@@ -1,0 +1,134 @@
+/* Basic Reset and Typography */
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+header {
+    text-align: center;
+    padding: 20px 0;
+}
+
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 5px;
+}
+
+nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #555;
+    font-size: 1.1em;
+}
+
+/* --- Main Content Section (Text Wrapping & Background) --- */
+.main-content-area {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #f4f4f4; /* Light gray background */
+    overflow: auto; /* Contains the floated image */
+}
+
+.content-text-wrap {
+    padding: 20px;
+}
+
+.cow-image {
+    float: right; /* Floats the image, causing the text to wrap around it */
+    width: 35%; /* Approximating the width relative to the container */
+    margin-left: 20px; /* Space between text and image */
+    max-width: 300px; 
+    height: auto;
+}
+
+.content-text-wrap p {
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* --- Gallery Grid Layout --- */
+.gallery-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    /* Uses a 3-column base for calculating 1/3, 1/2, 2/3 spans */
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 0; 
+}
+
+.gallery-item {
+    overflow: hidden;
+    position: relative;
+    padding-bottom: 100%; /* Default 1:1 aspect ratio */
+}
+
+.full-width-media {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    display: block;
+}
+
+/* Row 1 Layout */
+.video-item { 
+    grid-column: span 2;
+    padding-bottom: 75%; 
+}
+
+.train-image { 
+    grid-column: span 1;
+    padding-bottom: 75%; 
+}
+
+/* Row 2 Layout */
+.camera-image { 
+    /* This item appears to take 1.5/3 or 1/2 of the space */
+    grid-column: span 1; 
+    padding-bottom: 100%; 
+}
+
+.mountain-image { 
+    /* This item appears to take the remaining 2/3 or 1/2 of the space */
+    grid-column: span 2;
+    padding-bottom: 100%;
+}
+
+/* Row 3 Layout */
+.hills-image { 
+    grid-column: span 2;
+    padding-bottom: 66.6%; 
+}
+
+.car-image { 
+    grid-column: span 1;
+    padding-bottom: 66.6%; 
+}
+
+
+/* --- Mobile Responsiveness --- */
+@media (max-width: 768px) {
+    
+    /* Text Wrapping: Stacks the image above the text on small screens */
+    .cow-image {
+        float: none; 
+        width: 100%; 
+        max-width: 100%;
+        margin: 0 0 15px 0; 
+    }
+
+    /* Gallery: Stacks all items in a single column */
+    .gallery-grid {
+        grid-template-columns: 1fr; 
+    }
+    
+    .gallery-item {
+        grid-column: span 1 !important; 
+        padding-bottom: 60%; 
+    }
+}

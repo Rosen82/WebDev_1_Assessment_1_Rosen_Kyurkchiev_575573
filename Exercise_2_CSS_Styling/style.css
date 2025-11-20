@@ -1,0 +1,114 @@
+/* --- Global Styles --- */
+body {
+    /* Sets the background color for the entire page */
+    background-color: #f0f0f0;
+    
+    /* Sets the default body font and color */
+    font-family: Verdana, Geneva, sans-serif;
+    color: #333;
+    
+    /* Removes default margins and adds padding */
+    margin: 0;
+    padding: 2rem 0; /* Give the page top/bottom padding */
+}
+
+/* --- Layout Container --- */
+.container {
+    /* Limits the width of the content */
+    max-width: 800px;
+    
+    /* Centers the container on the page */
+    margin: 0 auto;
+    
+    /* Centers all text inside the container, as per the screenshot */
+    text-align: center;
+    
+    /* --- NEWLY ADDED/MODIFIED --- */
+    /* This creates the white box for the content */
+    background-color: #ffffff;
+    
+    /* This adds padding inside the white box */
+    padding: 1.5rem 2rem;
+    
+    /* Adds rounded corners to the white box */
+    border-radius: 10px;
+}
+
+/* --- Heading Styles (h1, h2, h3) --- */
+h1, h2, h3 {
+    /* Sets the bold, high-impact font for headings */
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    
+    /* Main brand green color */
+    color: #6aa824;
+    
+    /* Adds the dark text shadow seen in the image */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+    
+    /* Ensures the font is maximally bold */
+    font-weight: 700;
+    
+    /* Adds a slight space between letters for clarity */
+    letter-spacing: 1px;
+}
+
+h1 {
+    /* "Our Story" */
+    font-size: 4.5rem; /* Large main title */
+    margin-top: 0;
+    margin-bottom: 1rem;
+}
+
+h2 {
+    /* "Hit the Ground Running", "How Does it Work?", etc. */
+    font-size: 3rem;   /* Large section titles */
+    margin-top: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+/* --- Paragraph Text --- */
+p {
+    /* Slightly larger font for readability */
+    font-size: 1.1rem;
+    
+    /* Increases space between lines of text */
+    line-height: 1.6;
+    
+    /* Space below each paragraph */
+    margin-bottom: 1.5rem;
+}
+
+/* --- "Did you know?" Info Box --- */
+.info-box {
+    /* Sets the background to the brand's green color */
+    background-color: #6aa824;
+    
+    /* Makes all text inside the box white */
+    color: #ffffff;
+    
+    /* Creates the rounded corners */
+    border-radius: 15px;
+    
+    /* Adds internal spacing */
+    padding: 1.5rem 2rem;
+    
+    /* Adds space above and below the box */
+    margin: 2rem 0;
+}
+
+.info-box h3 {
+    /* Overrides the default heading color to be white */
+    color: #ffffff;
+    
+    /* Slightly smaller heading size for inside the box */
+    font-size: 2.5rem;
+    
+    /* Removes default top margin to fit nicely in the box */
+    margin-top: 0;
+    margin-bottom: 1rem;
+}
+
+.info-box p {
+    /* Removes the bottom margin from the last paragraph in the box */
+    margin-bottom: 0;
+}
